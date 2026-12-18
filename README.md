@@ -24,7 +24,7 @@ Together, these parameters influence the diversity, predictability and style of 
 
 **Key takeaway:** Understanding Temperature and Top-P helps us better understand how LLM configurations influence generated outputs and why choosing appropriate settings matters when developing AI-powered applications.
 
-https://github.com/Gbemisola23/llm-temperature-top-p-experiment/blob/42962725eafdcacf0c680b201bf67c05a13353e7/temperature_top_p_linkedin_carousel.pdf
+[https://github.com/Gbemisola23/llm-temperature-top-p-experiment/blob/42962725eafdcacf0c680b201bf67c05a13353e7/temperature_top_p_linkedin_carousel.pdf]
 
 
 ### Scenario 1
